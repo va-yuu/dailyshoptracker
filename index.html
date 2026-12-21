@@ -1,26 +1,120 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-lang="fr" data-title-fr="Daily Shop Tracker" data-title-en="Daily Shop Tracker">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Daily Shop Tracker – Support</title>
+<title>Daily Shop Tracker</title>
+<meta name="description" content="Boutique Fortnite du jour, historique des skins, liste de souhaits et rappel quotidien. Gratuit, sans compte, sans pub.">
+<meta name="theme-color" content="#1D4BC4">
+<meta property="og:title" content="Daily Shop Tracker">
+<meta property="og:description" content="Boutique Fortnite du jour et alerte quand tes souhaits sont en boutique.">
+<meta property="og:image" content="https://va-yuu.github.io/dailyshoptracker/assets/icon.png">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/anton.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css">
+<script src="lang.js"></script>
 </head>
-<body>
+<body class="home">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-apple" viewBox="0 0 24 24"><path d="M16.4 12.6c0-2.5 2-3.7 2.1-3.8a4.6 4.6 0 0 0-3.6-2c-1.5-.2-3 .9-3.7.9-.8 0-2-.9-3.2-.8a4.8 4.8 0 0 0-4 2.4c-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.1-1.2 2.9-2.4a10 10 0 0 0 1.3-2.7 4.2 4.2 0 0 1-2.3-3.8ZM14 5.2A4.2 4.2 0 0 0 15 2a4.3 4.3 0 0 0-2.8 1.4 4 4 0 0 0-1 3.1A3.5 3.5 0 0 0 14 5.2Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.3L4.2 7v.1L12 14.4l7.8-7.3V7L12 12.3Z"/></symbol>
+    <symbol id="i-torch" viewBox="0 0 24 24"><path d="M8 2h8v4l-2 4v11a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1V10L8 6V2Zm3 10v3h2v-3h-2Z"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M9 4h6l1.5 2H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3.5L9 4Zm3 4.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9Zm0 2a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 1.5c.6 5.6 4.9 9.9 10.5 10.5-5.6.6-9.9 4.9-10.5 10.5C11.4 16.9 7.1 12.6 1.5 12 7.1 11.4 11.4 7.1 12 1.5Z"/></symbol>
+  </defs>
+</svg>
+
+<header class="wrap top">
+  <a class="brand" href="./" aria-label="Daily Shop Tracker">
+    <img src="assets/icon.png" alt="" width="40" height="40">
+    <span>Daily Shop Tracker</span>
+  </a>
+  <div class="lang" role="group" aria-label="Langue / Language">
+    <button type="button" data-set="fr" aria-pressed="true">FR</button>
+    <button type="button" data-set="en" aria-pressed="false">EN</button>
+  </div>
+</header>
+
 <main>
-<h1>Daily Shop Tracker</h1>
-<p>La boutique Fortnite du jour, la recherche dans tout le catalogue, l’historique de chaque item et ta liste de souhaits.<br>
-<span lang="en">Today’s Fortnite item shop, full catalog search, item history and your wishlist.</span></p>
+  <section class="wrap hero">
+    <div class="hero-copy">
+      <h1 class="display">
+Daily<br>Shop<br><span class="hl">Tracker</span>
+      </h1>
+      <p class="sub"><span lang="fr">Boutique Fortnite du jour · Alerte quand tes souhaits sont en boutique</span><span lang="en">Today’s Fortnite item shop · Alert when your wishes are in the shop</span></p>
+      <a class="store" href="#support" aria-label="Bientôt sur l’App Store / Coming soon to the App Store">
+        <svg aria-hidden="true"><use href="#i-apple"/></svg>
+        <span><small lang="fr">Bientôt sur</small><small lang="en">Coming soon to the</small>App Store</span>
+      </a>
+    </div>
 
-<h2>Support</h2>
-<p>Un bug, une question, une idée ? / A bug, a question, an idea?<br>
-<a href="mailto:vayuu.pro@gmail.com">vayuu.pro@gmail.com</a></p>
+    <!-- Écran verrouillé à 01:00 : l'heure du changement de boutique en France (hiver). Noms de skins fictifs. -->
+    <div class="phone" aria-hidden="true">
+      <div class="lock">
+        <div class="lock-date"><span lang="fr">lundi 21 décembre</span><span lang="en">Monday, December 21</span></div>
+        <div class="lock-time">1:00</div>
+        <div class="notif">
+          <img src="assets/icon.png" alt="" width="38" height="38">
+          <div class="notif-body">
+            <div class="notif-head"><b>Shop Tracker</b><span lang="fr">maintenant</span><span lang="en">now</span></div>
+            <p class="notif-title"><span lang="fr">2 de tes souhaits sont en boutique !</span><span lang="en">2 of your wishes are in the shop!</span></p>
+            <p class="notif-text">Ronin Néon, Capitaine Givre</p>
+          </div>
+        </div>
+        <div class="notif notif-ghost">
+          <img src="assets/icon.png" alt="" width="38" height="38">
+          <div class="notif-body">
+            <div class="notif-head"><b>Shop Tracker</b><span lang="fr">hier</span><span lang="en">yesterday</span></div>
+            <p class="notif-title"><span lang="fr">La boutique du jour t’attend</span><span lang="en">Today’s shop is waiting for you</span></p>
+          </div>
+        </div>
+        <div class="lock-bottom"><span><svg><use href="#i-torch"/></svg></span><span><svg><use href="#i-camera"/></svg></span></div>
+      </div>
+    </div>
+  </section>
 
-<h2>Liens / Links</h2>
-<p><a href="privacy.html">Confidentialité / Privacy policy</a></p>
+  <section class="wrap list" aria-label="Fonctionnalités / Features">
+    <ul>
+      <li><span class="display"><span lang="fr">Boutique du jour</span><span lang="en">Today’s shop</span></span><span lang="fr">Prix, promos, temps restant.</span><span lang="en">Prices, discounts, time left.</span></li>
+      <li><span class="display"><span lang="fr">Historique</span><span lang="en">History</span></span><span lang="fr">Passages en boutique, dernière apparition.</span><span lang="en">Shop appearances, last seen.</span></li>
+      <li><span class="display"><span lang="fr">Casier</span><span lang="en">Locker</span></span><span lang="fr">Les items que tu possèdes.</span><span lang="en">The items you own.</span></li>
+      <li><span class="display">Widget</span><span lang="fr">Boutique du jour sur l’écran d’accueil.</span><span lang="en">Today’s shop on the home screen.</span></li>
+    </ul>
+  </section>
 
-<p class="note">Application non officielle. Fortnite est une marque déposée d’Epic Games, Inc. Cette application n’est ni affiliée, ni sponsorisée, ni approuvée par Epic Games. Certains contenus utilisés sont des marques et/ou des œuvres protégées d’Epic Games, Inc. Tous droits réservés par Epic.<br>
-<span lang="en">Unofficial app. Fortnite is a registered trademark of Epic Games, Inc. This app is not affiliated with, sponsored by or endorsed by Epic Games. Portions of the materials used are trademarks and/or copyrighted works of Epic Games, Inc. All rights reserved by Epic.</span></p>
+  <div class="band">
+    <ul>
+      <li><span lang="fr">Gratuit</span><span lang="en">Free</span></li>
+      <li aria-hidden="true"><svg><use href="#i-spark"/></svg></li>
+      <li><span lang="fr">Sans compte</span><span lang="en">No account</span></li>
+      <li aria-hidden="true"><svg><use href="#i-spark"/></svg></li>
+      <li><span lang="fr">Sans pub</span><span lang="en">No ads</span></li>
+    </ul>
+  </div>
+
+  <section class="wrap support" id="support">
+    <h2 class="display">Support</h2>
+    <a class="btn" href="mailto:vayuu.pro@gmail.com?subject=Daily%20Shop%20Tracker">
+      <svg aria-hidden="true"><use href="#i-mail"/></svg>
+      <span>vayuu.pro@gmail.com</span>
+    </a>
+  </section>
 </main>
+
+<footer>
+  <div class="wrap">
+    <nav>
+      <a href="./#support">Support</a>
+      <a href="privacy.html"><span lang="fr">Confidentialité</span><span lang="en">Privacy</span></a>
+    </nav>
+    <p>
+      <span lang="fr">© 2026 Vayuu · Application non officielle, non affiliée à Epic Games. Fortnite est une marque déposée d’Epic Games, Inc.</span>
+      <span lang="en">© 2026 Vayuu · Unofficial app, not affiliated with Epic Games. Fortnite is a registered trademark of Epic Games, Inc.</span>
+    </p>
+  </div>
+</footer>
 </body>
 </html>
